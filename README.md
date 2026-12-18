@@ -11,6 +11,8 @@
 
 ### 🧠 About
 
+<img src="assets/avatar.gif" alt="Animated neural avatar of Biswick Jeremiah" width="170" align="right">
+
 I build machine-learning models, LLM applications and data systems that turn agricultural research into advice people can use, with Malawi as my starting point.
 
 - 🌱 Data scientist and agricultural economist
